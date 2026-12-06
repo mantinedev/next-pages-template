@@ -30,8 +30,8 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@storybook/addon-themes": "^10.0.0",
-    "@storybook/nextjs": "^10.0.0",
+    "@storybook/addon-themes": "^11.0.0",
+    "@storybook/nextjs": "^11.0.0",
     "@testing-library/dom": "^10.4.1",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.0",
@@ -48,7 +48,7 @@
     "postcss": "^8.5.6",
     "postcss-preset-mantine": "1.18.0",
     "postcss-simple-vars": "^7.0.1",
-    "storybook": "^10.0.0",
+    "storybook": "^11.0.0",
     "stylelint": "^18.0.0",
     "stylelint-config-standard": "^41.0.0",
     "typescript": "7.0.2"
