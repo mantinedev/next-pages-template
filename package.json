@@ -22,10 +22,10 @@
     "storybook:build": "storybook build"
   },
   "dependencies": {
-    "@mantine/core": "9.8.2",
-    "@mantine/hooks": "9.8.2",
+    "@mantine/core": "9.8.3",
+    "@mantine/hooks": "9.8.3",
     "@next/bundle-analyzer": "^16.0.0",
-    "next": "16.4.6",
+    "next": "16.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
@@ -43,7 +43,7 @@
     "jest-environment-jsdom": "^30.2.0",
     "knip": "^6.47.0",
     "oxc-config-mantine": "^1.0.0",
-    "oxfmt": "^0.80.0",
+    "oxfmt": "^0.81.0",
     "oxlint": "^1.70.0",
     "postcss": "^8.5.6",
     "postcss-preset-mantine": "1.18.0",
